@@ -1,0 +1,7 @@
+{
+  "name": "Mingle Creative World and Events",
+  "description": "Professional event planning and management website featuring creative concepts, seamless organization, and client-centric services in Ghana.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
